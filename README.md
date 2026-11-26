@@ -12,7 +12,7 @@ One out-of-office auto-reply as if a houseplant had written it: ignored since Ma
 node main.ts
 ```
 
-Writes the line to `/output/entry.txt` (116 characters, one line, deterministic).
+Writes the line to `/output/entry.txt` (115 characters, one line, deterministic).
 
 ---
 
